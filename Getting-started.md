@@ -1,0 +1,1 @@
+TODO: Explain the basics in push notifications how the package handles notifications send them, how they are received on the client in forground/background/icons/sound/badge/alert/trigger open app etc.
