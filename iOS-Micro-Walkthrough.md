@@ -78,7 +78,7 @@ openssl x509 -in <your_certificate_file>.cer -inform der -out <your_certificate_
 openssl pkcs12 -nocerts -out <your_keyname>.pem -in <your_keyame>.p12
 ```  
 
-Enter your chosen password from when you exported your .p12 file, then create a password for the .pam file (Bonus, just keep it the same, ie enter the same password 3 times.)  
+Enter your chosen password from when you exported your .p12 file, then create a password for the .pem file (Bonus, just keep it the same, ie enter the same password 3 times.)  
 
 
 **Test your cert and key:**  
