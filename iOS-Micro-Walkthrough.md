@@ -16,7 +16,7 @@ Make sure you select Explicit App ID:
 
 ![](https://cloud.githubusercontent.com/assets/246231/5607499/c48a081a-9423-11e4-8eec-2b9f0688082a.png)  
 
-The Bundle ID you fill in will need to be put into xCode once Meteor builds your package, make sure you remember it (I'll use <bundle_id> where you need it again).  
+The Bundle ID you fill in will need to be put into xCode once Meteor builds your package, make sure you remember it (I'll use `<bundle_id>` where you need it again).  
 
 Under App Services, make sure you select Push Notifications:  
 
@@ -149,10 +149,10 @@ Then build your app and start your server by using:
 meteor run ios-device --mobile-server <local_ip>:<local_port>  
 ```
 
-Let the project open in xCode and make sure the Bundle Identifier is set properly to the <bundle_id> you created earlier.  
+Let the project open in xCode and make sure the Bundle Identifier is set properly to the `<bundle_id>` you created earlier.  
 
 
-Still in xCode make your way over to Build Settings and select the view of ALL and scroll down to code signing and select the proper Provisioning Profile here (should be the same as your <bundle_id> from earlier):  
+Still in xCode make your way over to Build Settings and select the view of ALL and scroll down to code signing and select the proper Provisioning Profile here (should be the same as your `<bundle_id>` from earlier):  
 
 ![](https://cloud.githubusercontent.com/assets/246231/5607495/c47eabf0-9423-11e4-8656-3055ed3bd4ff.png)  
 
