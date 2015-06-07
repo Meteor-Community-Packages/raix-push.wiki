@@ -176,13 +176,16 @@ Push.send({from: 'push',title: 'Congratulations',text: 'You can now Push to this
 ```
 
 **Gotchas (iOS)**
+
 Debugging this can be a little finicky due to setting up the keys. 
 
  Assuming you received the 
 ```Verify return code: 0 (ok)``` message here are some problems to check for
 
     *) make sure config.push.json is in the <app_root>
+
     *) if you reference keys that don't exist you will get a nondescript error when starting the console "meteor run ios-device --mobile-server 192.xxx.xxx.xxx:3000"
+
     *) make sure you have "Push.debug=true" and see "(STDERR) WARNING: Push APN is in development mode" when you start meteor
 
 **Running the app**
@@ -190,10 +193,11 @@ Debugging this can be a little finicky due to setting up the keys.
     *) Make sure your <widget id="myid"> in cordova-build-override/config.xml is the correct appID you set in your certificates and keys. In Xcode under build settings search for "provision" and make sure you have the proper provisioning profile. It will warn you if there is an issue with your provisioning profile and have a button "fix issue" however, this will most likely set it to a wild card, which you cannot use. Make sure your appID certificates match your appID project name in Xcode. If you have to change these, you will need to regenerate your keys and certificates with the updated appID.
   
 **Errors when sending Push**
+
 ```Push.send({ from: 'Text', title: 'Hello', text: 'World', badge: 12, query: { }});```
 
-  *) "Error: error:06065064:digital envelope routines:EVP_DecryptFinal_ex:bad decrypt" is a bad password in config.push.json
- *) if you swap your key and cert in config.push.json raix will throw an exception when you send
+    *)"Error: error:06065064:digital envelope routines:EVP_DecryptFinal_ex:bad decrypt" is a bad password in config.push.json
+    *)if you swap your key and cert in config.push.json raix will throw an exception when you send
 
 
 _This micro-tutorial will be updated based on feedback, so please actively create issues as you run into problems._
