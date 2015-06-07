@@ -103,10 +103,10 @@ Verify return code: 0 (ok)
 Otherwise something is probably wrong with your key or you can't connect to the server, scroll up to see relevant error messages.  
 
 
-Upon success, add the two .pem files to the <project_root>/private directory (create the directory if it doesn't exist).  
+Upon success, add the two .pem files to the `<project_root>/private directory` (create the directory if it doesn't exist).  
 
 
-Create config.push.json in your <project_root> and fill use this template, changing the data to match your password, file names (just the filename, as it expects them to be in the private directory already), and gateway.  
+Create config.push.json in your `<project_root>` and fill use this template, changing the data to match your password, file names (just the filename, as it expects them to be in the private directory already), and gateway.  
 
 
 _DEV:_
@@ -168,7 +168,7 @@ Now watch your meteor console, as the app opens you should see the deivce regist
 
 **If so, let's try this now:**  
 
-Press the home button on your device to 'de-focus' the app.  Open another terminal window, go to your <project_root> and run 'meteor shell'.  
+Press the home button on your device to 'de-focus' the app.  Open another terminal window, go to your `<project_root> `and run 'meteor shell'.  
 
 **Once that loads paste this:**
 ```javascript
@@ -182,7 +182,7 @@ Debugging this can be a little finicky due to setting up the keys.
  Assuming you received the 
 ```Verify return code: 0 (ok)``` message here are some problems to check for
 
-* make sure config.push.json is in the <app_root>
+* make sure config.push.json is in the `<project_root>`
 * if you reference keys that don't exist you will get a nondescript error when starting the server ```meteor run ios-device --mobile-server 192.xxx.xxx.xxx:3000```
 * make sure you have ```Push.debug=true``` and see ```(STDERR) WARNING: Push APN is in development mode``` when you start meteor
 
