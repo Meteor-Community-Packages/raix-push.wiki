@@ -183,7 +183,7 @@ Debugging this can be a little finicky due to setting up the keys.
 ```Verify return code: 0 (ok)``` message here are some problems to check for
 
 * make sure config.push.json is in the <app_root>
-* if you reference keys that don't exist you will get a nondescript error when starting the console "meteor run ios-device --mobile-server 192.xxx.xxx.xxx:3000"
+* if you reference keys that don't exist you will get a nondescript error when starting the server ```meteor run ios-device --mobile-server 192.xxx.xxx.xxx:3000```
 * make sure you have ```Push.debug=true``` and see ```(STDERR) WARNING: Push APN is in development mode``` when you start meteor
 
 **Running the app**
