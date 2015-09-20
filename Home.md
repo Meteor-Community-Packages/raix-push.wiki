@@ -12,6 +12,7 @@ For now this package supports `APN` and `GCM` (iOS and Android) via the official
 If you need help please use this wiki as the main source. If you find issues please help to improve this wiki and the package in general.
 
 * Use issues to file bugs
+* Checkout the <a href="https://github.com/raix/push/wiki/raix:push-Newbie-Manual">Newbie Manual</a>
 * Use the official Google Group [Meteor talk](https://groups.google.com/forum/?fromgroups#!forum/meteor-talk) to ask for help
 * Use Stack Overflow to ask for help *(tag: "meteor push")*
 
