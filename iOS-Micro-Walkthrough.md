@@ -106,7 +106,7 @@ Otherwise something is probably wrong with your key or you can't connect to the 
 Upon success, add the two .pem files to the `<project_root>/private directory` (create the directory if it doesn't exist).  
 
 
-Create config.push.json in your `<project_root>` and fill use this template, changing the data to match your password, file names (just the filename, as it expects them to be in the private directory already), and gateway.  
+Create `config.push.json` in your `<project_root>` and fill use this template, changing the data to match your password, file names (just the filename, as it expects them to be in the private directory already), and gateway.  
 
 
 _DEV:_
