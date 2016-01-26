@@ -114,8 +114,8 @@ _DEV:_
 {
   "apn": {
     "passphrase": "<your_password>",  
-    "key": "<your_certificate_file>.pem",
-    "cert": "<your_keyname>.pem",
+    "key": "<your_keyname>.pem",
+    "cert": "<your_certificate_file>.pem",
     "gateway": "gateway.sandbox.push.apple.com"
   },
   "production": false
@@ -127,8 +127,8 @@ _PROD:_
 {
   "apn": {
     "passphrase": "<your_password>",  
-    "key": "<your_certificate_file>.pem",
-    "cert": "<your_keyname>.pem",
+    "key": "<your_keyname>.pem",
+    "cert": "<your_certificate_file>.pem",
     "gateway": "gateway.push.apple.com"
   },
   "production": true
