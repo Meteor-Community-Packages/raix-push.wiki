@@ -159,5 +159,7 @@ It'll take a few seconds and you should see a push notification on your phone!!!
 <img src="https://s3.amazonaws.com/f.cl.ly/items/1h2r0L3S0L0n400k1S3M/Screen%20Shot%202015-09-20%20at%2012.32.12%20PM.png">
 
 
+If its not working
+https://github.com/raix/push/issues/24
 
 
