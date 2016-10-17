@@ -42,6 +42,7 @@ If you get this response, you are golden.
 ### Next Steps
 
 ##### Make sure you have a config.push.json
+_This is depreciating. See [Basic Config Example](https://github.com/raix/push/blob/master/docs/BASIC.md) for new method._
 <pre>
 {
   "apn": {
